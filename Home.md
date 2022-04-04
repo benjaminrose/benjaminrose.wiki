@@ -1,9 +1,11 @@
 Welcome to the benjaminrose wiki! I am using this as a test space.
 
 
-# Roman
+# Welcome
 
 Welcome text.
+
+# Resources
 
 * [[Getting Started]]
 * [[Roman Information]]
